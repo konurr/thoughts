@@ -1,3 +1,8 @@
+---
+topic: complexity
+date: 2026-06-02
+---
+
 # On Complexity with AI
 
 Are we (humans) holding onto a notion that the work we do is 'too complex' for reasons we probably shouldn't?
